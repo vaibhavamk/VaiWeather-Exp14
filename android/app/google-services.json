@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "562113695820",
+    "project_id": "vaiweather",
+    "storage_bucket": "vaiweather.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562113695820:android:4c621269b7687a6baf64e9",
+        "android_client_info": {
+          "package_name": "com.vaiweather"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSPTr54RkSJOeFejut0iWn7f9O4PytRtw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
